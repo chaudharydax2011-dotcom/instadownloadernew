@@ -1,0 +1,7 @@
+{
+  "name": "instagrab-downloader",
+  "version": "1.0.0",
+  "dependencies": {
+    "snapinsta": "github:Jumpathy/snapinsta"
+  }
+}
